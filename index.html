@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ASUS ROG Official Store PH — Gaming Laptops</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ░░ LOADING SCREEN ░░ -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">ASUS<span>ROG</span></div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <p class="loader-text">INITIALIZING STORE...</p>
+  </div>
+</div>
+
+<!-- ░░ TOP BAR ░░ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>🚚 FREE SHIPPING ON ORDERS OVER ₱5,000</span>
+    <span class="tb-div">|</span>
+    <span>📦 SHIPS IN 1–2 BUSINESS DAYS</span>
+    <span class="tb-div">|</span>
+    <span>📞 1800-1441-2787 · MON–SAT 9AM–6PM</span>
+  </div>
+</div>
+
+<!-- ░░ NAVBAR ░░ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo"><span class="logo-a">ASUS</span><span class="logo-rog">ROG</span></div>
+    <ul class="nav-links">
+      <li><a href="#catalog">All Laptops</a></li>
+      <li class="nav-active"><a href="#catalog">ROG Series</a></li>
+      <li><a href="#catalog">TUF Gaming</a></li>
+      <li><a href="#catalog">ZenBook</a></li>
+      <li><a href="#catalog">Monitors</a></li>
+      <li><a href="#catalog">Deals</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-btn" title="Search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="nav-btn" title="Account">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="nav-btn cart-btn" id="cartToggleBtn" title="Cart">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-scanline"></div>
+</nav>
+
+<!-- ░░ HERO ░░ -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-glow-l"></div>
+    <div class="hero-glow-r"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="hero-line"></span>
+      <span class="hero-tag">// OFFICIAL ASUS STORE PHILIPPINES</span>
+      <span class="hero-line r"></span>
+    </div>
+    <h1 class="hero-title">
+      <span class="ht-1">DOMINATE</span>
+      <span class="ht-2">EVERY <em>BATTLEFIELD</em></span>
+    </h1>
+    <p class="hero-sub">ROG. Republic of Gamers. The world's most advanced gaming laptops — available now with 0% installment and free nationwide delivery.</p>
+    <div class="hero-ctas">
+      <a href="#catalog" class="hero-btn-primary">SHOP NOW</a>
+      <a href="#catalog" class="hero-btn-ghost">VIEW ALL MODELS</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs-item"><span class="hs-num">50+</span><span class="hs-lbl">Models Available</span></div>
+      <div class="hs-sep"></div>
+      <div class="hs-item"><span class="hs-num">2YR</span><span class="hs-lbl">Global Warranty</span></div>
+      <div class="hs-sep"></div>
+      <div class="hs-item"><span class="hs-num">0%</span><span class="hs-lbl">Installment Plans</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ░░ CATALOG ░░ -->
+<section class="catalog" id="catalog">
+  <div class="catalog-container">
+    <div class="catalog-header">
+      <div class="ch-left">
+        <span class="cat-eyebrow">// PRODUCT LINEUP</span>
+        <h2 class="cat-title">CHOOSE YOUR WEAPON</h2>
+      </div>
+      <div class="cat-filters">
+        <button class="filter-btn active" onclick="filterProducts('all',this)">ALL</button>
+        <button class="filter-btn" onclick="filterProducts('rog',this)">ROG</button>
+        <button class="filter-btn" onclick="filterProducts('tuf',this)">TUF</button>
+        <button class="filter-btn" onclick="filterProducts('zenbook',this)">ZENBOOK</button>
+        <button class="filter-btn" onclick="filterProducts('proart',this)">PROART</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- CARD 1 -->
+      <div class="prod-card featured" data-category="rog" onclick="openProduct(0)">
+        <div class="pc-badges"><span class="pcb hot">🔥 BESTSELLER</span><span class="pcb new-b">NEW 2025</span></div>
+        <div class="pc-img-wrap"><img src="zep.jpg" alt="ROG Zephyrus G16" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series rog">ASUS ROG</span>
+          <h3 class="pc-name">Zephyrus G16</h3>
+          <p class="pc-spec">Core Ultra 9 · RTX 4090 · 16" OLED 240Hz</p>
+          <div class="pc-rating">★★★★★ <span>(2,341)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱149,995</span><span class="pc-old">₱169,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="prod-card" data-category="rog" onclick="openProduct(1)">
+        <div class="pc-badges"><span class="pcb hot">⚡ TOP SPEC</span></div>
+        <div class="pc-img-wrap"><img src="rog.jpg" alt="ROG Strix SCAR 18" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series rog">ASUS ROG</span>
+          <h3 class="pc-name">Strix SCAR 18</h3>
+          <p class="pc-spec">i9-14900HX · RTX 4090 · 18" QHD+ 240Hz</p>
+          <div class="pc-rating">★★★★★ <span>(1,204)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱199,995</span><span class="pc-old">₱219,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="prod-card" data-category="rog" onclick="openProduct(2)">
+        <div class="pc-badges"><span class="pcb sale-b">SALE 15% OFF</span></div>
+        <div class="pc-img-wrap"><img src="flow.jpg" alt="ROG Flow X16" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series rog">ASUS ROG</span>
+          <h3 class="pc-name">Flow X16 2-in-1</h3>
+          <p class="pc-spec">Ryzen 9 7940HX · RTX 4070 · 16" QHD+ 165Hz</p>
+          <div class="pc-rating">★★★★½ <span>(876)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱109,995</span><span class="pc-old">₱129,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="prod-card" data-category="tuf" onclick="openProduct(3)">
+        <div class="pc-badges"><span class="pcb value-b">💰 BEST VALUE</span></div>
+        <div class="pc-img-wrap"><img src="a16.jpg" alt="TUF Gaming A16" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series tuf">ASUS TUF</span>
+          <h3 class="pc-name">Gaming A16</h3>
+          <p class="pc-spec">Ryzen 7 7745HX · RTX 4060 · 16" FHD 165Hz</p>
+          <div class="pc-rating">★★★★½ <span>(3,820)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱74,995</span><span class="pc-old">₱84,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="prod-card" data-category="tuf" onclick="openProduct(4)">
+        <div class="pc-badges"><span class="pcb new-b">MIL-STD-810H</span></div>
+        <div class="pc-img-wrap"><img src="tuf.jpg" alt="TUF Gaming F15" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series tuf">ASUS TUF</span>
+          <h3 class="pc-name">Gaming F15</h3>
+          <p class="pc-spec">i7-13700H · RTX 4060 · 15.6" FHD 144Hz</p>
+          <div class="pc-rating">★★★★☆ <span>(2,156)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱64,995</span><span class="pc-old">₱72,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="prod-card" data-category="zenbook" onclick="openProduct(5)">
+        <div class="pc-badges"><span class="pcb zen-b">🎨 CREATOR</span></div>
+        <div class="pc-img-wrap"><img src="zen.jpg" alt="ZenBook Pro 14" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series zen">ASUS ZenBook</span>
+          <h3 class="pc-name">Pro 14 OLED</h3>
+          <p class="pc-spec">Core Ultra 7 · RTX 4060 · 14.5" OLED 120Hz</p>
+          <div class="pc-rating">★★★★★ <span>(892)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱109,995</span><span class="pc-old">₱119,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="prod-card" data-category="proart" onclick="openProduct(6)">
+        <div class="pc-badges"><span class="pcb pro-b">🖥 WORKSTATION</span></div>
+        <div class="pc-img-wrap"><img src="proart.jpg" alt="ProArt Studiobook 16" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series pro">ASUS ProArt</span>
+          <h3 class="pc-name">Studiobook 16</h3>
+          <p class="pc-spec">Core Ultra 9 · RTX 4090 · 16" OLED 4K 60Hz</p>
+          <div class="pc-rating">★★★★★ <span>(412)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱229,995</span><span class="pc-old">₱249,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="prod-card" data-category="rog" onclick="openProduct(7)">
+        <div class="pc-badges"><span class="pcb hot">🎮 HANDHELD</span></div>
+        <div class="pc-img-wrap"><img src="rog.jpg" alt="ROG Ally X" class="pc-img"/><div class="pc-shine"></div></div>
+        <div class="pc-info">
+          <span class="pc-series rog">ASUS ROG</span>
+          <h3 class="pc-name">Ally X</h3>
+          <p class="pc-spec">Ryzen Z1 Extreme · AMD RDNA 3 · 7" FHD 120Hz</p>
+          <div class="pc-rating">★★★★½ <span>(2,105)</span></div>
+          <div class="pc-prices"><span class="pc-price">₱49,995</span><span class="pc-old">₱55,995</span></div>
+          <button class="pc-btn"><span>VIEW DETAILS →</span></button>
+        </div>
+        <div class="pc-glow-hover"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ PRODUCT MODAL ░░ -->
+<div class="modal-overlay" id="modalOverlay"></div>
+<div class="product-modal" id="productModal">
+  <button class="modal-close-btn" id="modalCloseBtn">✕</button>
+
+  <div class="modal-inner">
+    <!-- Gallery -->
+    <div class="modal-gallery">
+      <div class="modal-main-wrap">
+        <div class="modal-img-badges" id="modalBadges"></div>
+        <img id="modalMainImg" src="" alt="" class="modal-main-img"/>
+        <div class="img-scanline"></div>
+      </div>
+      <div class="modal-thumbs" id="modalThumbs"></div>
+      <p class="modal-caption" id="modalCaption">Front view</p>
+      <div class="modal-trust">
+        <div class="mt-itm"><span>🏅</span><span>Official ASUS<br>Authorized</span></div>
+        <div class="mt-itm"><span>🔧</span><span>2-Year<br>Warranty</span></div>
+        <div class="mt-itm"><span>↩️</span><span>30-Day<br>Returns</span></div>
+        <div class="mt-itm"><span>🔒</span><span>Secure<br>Payment</span></div>
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div class="modal-info">
+      <div class="mi-top">
+        <div class="mi-brand-row">
+          <span class="mi-brand" id="miBrand">ASUS ROG</span>
+          <span class="mi-sku" id="miSku">SKU: —</span>
+        </div>
+        <h2 class="mi-title" id="miTitle">—</h2>
+        <p class="mi-sub" id="miSub">—</p>
+        <div class="mi-rating">
+          <span class="mi-stars" id="miStars">★★★★★</span>
+          <span class="mi-score" id="miScore">4.9</span>
+          <span class="mi-sep">|</span>
+          <span class="mi-revtxt" id="miRevTxt">0 Ratings</span>
+          <span class="mi-sep">|</span>
+          <span class="mi-soldtxt" id="miSoldTxt">0 sold</span>
+        </div>
+      </div>
+
+      <div class="mdivider"></div>
+
+      <div class="mi-pricing">
+        <div class="mi-price-row">
+          <span class="mi-price" id="miPrice">₱0</span>
+          <span class="mi-was" id="miWas">₱0</span>
+          <span class="mi-save" id="miSave">—</span>
+        </div>
+        <div class="mi-install">
+          <span>As low as</span>
+          <strong class="mi-monthly" id="miMonthly">₱0/mo</strong>
+          <span>× 36 months · 0% interest</span>
+        </div>
+        <div class="mi-stock-row">
+          <span class="stock-dot-anim"></span>
+          <span class="mi-stocktxt" id="miStockTxt">In Stock</span>
+          <span class="mi-urgency" id="miUrgency"></span>
+        </div>
+      </div>
+
+      <div class="mdivider"></div>
+
+      <div class="mi-variants">
+        <div class="mv-group">
+          <div class="mv-lbl-row"><span class="mv-lbl">Configuration:</span><span class="mv-sel" id="mvConfigSel">—</span></div>
+          <div class="mv-config-grid" id="mvConfigGrid"></div>
+        </div>
+        <div class="mv-group">
+          <div class="mv-lbl-row"><span class="mv-lbl">Color:</span><span class="mv-sel" id="mvColorSel">—</span></div>
+          <div class="mv-swatches" id="mvSwatches"></div>
+        </div>
+      </div>
+
+      <div class="mdivider"></div>
+
+      <div class="mi-purchase">
+        <div class="mi-qty-row">
+          <span class="mi-qty-lbl">Qty:</span>
+          <div class="mi-qty-ctrl">
+            <button id="qtyMinus" onclick="changeModalQty(-1)">−</button>
+            <input type="number" id="modalQty" value="1" min="1" max="7" oninput="clampModalQty()"/>
+            <button id="qtyPlus" onclick="changeModalQty(1)">+</button>
+          </div>
+          <span class="mi-qty-note">Max 7 per order</span>
+        </div>
+        <div class="mi-action-btns">
+          <button class="mi-btn-cart" id="miAddCartBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            <span>ADD TO CART</span>
+          </button>
+          <button class="mi-btn-buy">⚡ BUY NOW</button>
+        </div>
+        <div class="mi-sec-btns">
+          <button class="mi-sec-btn" id="miWishBtn" onclick="toggleWish(this)">♡ WISHLIST</button>
+          <button class="mi-sec-btn">⇄ COMPARE</button>
+          <button class="mi-sec-btn">↗ SHARE</button>
+        </div>
+      </div>
+
+      <div class="mdivider"></div>
+
+      <div class="mi-keyspecs">
+        <h4 class="mi-ks-hd">// KEY SPECIFICATIONS</h4>
+        <div class="mi-specs-tbl" id="miSpecsTbl"></div>
+        <div class="mi-delivery">
+          <div class="del-row"><span>🚚</span><div><b>Free Standard Delivery</b><p>Est. Apr 8–10 · Nationwide</p></div></div>
+          <div class="del-row"><span>🏪</span><div><b>Store Pickup — Free</b><p>SM Iloilo City & Robinsons Iloilo</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Tabs -->
+  <div class="modal-tabs-section">
+    <div class="mt-nav">
+      <button class="mt-tab active" onclick="switchMTab('mtOverview',this)">OVERVIEW</button>
+      <button class="mt-tab" onclick="switchMTab('mtSpecs',this)">FULL SPECS</button>
+      <button class="mt-tab" onclick="switchMTab('mtReviews',this)">REVIEWS</button>
+    </div>
+    <div class="mt-pane active" id="mtOverview"><div id="mtoContent"></div></div>
+    <div class="mt-pane hidden" id="mtSpecs"><div id="mtsContent"></div></div>
+    <div class="mt-pane hidden" id="mtReviews"><div id="mtrContent"></div></div>
+  </div>
+</div>
+
+<!-- ░░ CART SIDEBAR ░░ -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-sidebar" id="cartSidebar">
+  <div class="cs-head">
+    <h3>CART <span id="cartCountSide">0</span></h3>
+    <button class="cs-close-btn" id="cartCloseBtn">✕</button>
+  </div>
+  <div class="cs-body" id="cartItems">
+    <div class="cs-empty"><span>🛒</span><p>Your cart is empty</p></div>
+  </div>
+  <div class="cs-foot" id="cartFoot" style="display:none">
+    <div class="cs-total-row"><span>SUBTOTAL</span><strong id="cartTotal">₱0</strong></div>
+    <p class="cs-note">✅ Free shipping · VAT included</p>
+    <button class="cs-checkout-btn">PROCEED TO CHECKOUT →</button>
+    <button class="cs-cont-btn" id="cartContBtn">Continue Shopping</button>
+  </div>
+</aside>
+
+<!-- ░░ TOAST ░░ -->
+<div class="toast" id="toast"></div>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="site-footer">
+  <div class="footer-glow-bg"></div>
+  <div class="ft-wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <p class="ft-logo">ASUS<span>ROG</span></p>
+        <p class="ft-tagline">// IN SEARCH OF INCREDIBLE</p>
+        <p class="ft-desc">The official ASUS Store Philippines. Authorized retailer with nationwide delivery and full warranty support.</p>
+        <div class="ft-socials">
+          <a href="#" class="fs-b">FB</a><a href="#" class="fs-b">IG</a><a href="#" class="fs-b">TW</a><a href="#" class="fs-b">YT</a><a href="#" class="fs-b">DC</a>
+        </div>
+      </div>
+      <div class="ft-col"><h5>PRODUCTS</h5><a href="#">Gaming Laptops</a><a href="#">ZenBook Series</a><a href="#">ProArt Series</a><a href="#">Monitors</a><a href="#">Accessories</a></div>
+      <div class="ft-col"><h5>SUPPORT</h5><a href="#">Warranty Registration</a><a href="#">Service Centers</a><a href="#">Drivers & Manuals</a><a href="#">Contact Us</a><a href="#">MyASUS App</a></div>
+      <div class="ft-col"><h5>STORE</h5><a href="#">Track My Order</a><a href="#">Return Policy</a><a href="#">Installment Plans</a><a href="#">Corporate Sales</a><a href="#">Affiliate Program</a></div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2025 ASUSTeK Computer Inc. All rights reserved. Prices in Philippine Peso (₱). VAT included.</p>
+      <div class="ft-pay"><span>VISA</span><span>MC</span><span>GCash</span><span>PayMaya</span><span>BPI</span><span>BDO</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░░░░░░░░ SCRIPTS ░░░░░░░░░ -->
+<script>
+// ════════════════════════════════════════
+//  CUSTOM CURSOR — Fixed (uses mousemove on document)
+// ════════════════════════════════════════
+const dot  = document.getElementById('cursorDot');
+const ring = document.getElementById('cursorRing');
+let mouseX = -200, mouseY = -200;
+let ringX  = -200, ringY  = -200;
+
+// Track mouse across entire document including drag
+document.addEventListener('mousemove', e => {
+  mouseX = e.clientX;
+  mouseY = e.clientY;
+  dot.style.left = mouseX + 'px';
+  dot.style.top  = mouseY + 'px';
+});
+
+// Smooth ring follows with RAF
+function animateRing() {
+  ringX += (mouseX - ringX) * 0.14;
+  ringY += (mouseY - ringY) * 0.14;
+  ring.style.left = ringX + 'px';
+  ring.style.top  = ringY + 'px';
+  requestAnimationFrame(animateRing);
+}
+animateRing();
+
+// Hide/show when leaving/entering window
+document.addEventListener('mouseleave', () => { dot.style.opacity = '0'; ring.style.opacity = '0'; });
+document.addEventListener('mouseenter', () => { dot.style.opacity = '1'; ring.style.opacity = '1'; });
+
+// Scale ring on click/drag
+document.addEventListener('mousedown', () => ring.classList.add('clicking'));
+document.addEventListener('mouseup',   () => ring.classList.remove('clicking'));
+
+// Enlarge ring on interactive elements
+document.addEventListener('mouseover', e => {
+  const t = e.target.closest('button, a, .prod-card, .mthumb, .mv-config, .mv-swatch, .filter-btn');
+  if (t) ring.classList.add('hovering');
+  else   ring.classList.remove('hovering');
+});
+
+// ════════════════════════════════════════
+//  LOADER
+// ════════════════════════════════════════
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('loader').classList.add('done');
+  }, 1800);
+});
+
+// ════════════════════════════════════════
+//  NAVBAR SCROLL
+// ════════════════════════════════════════
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ════════════════════════════════════════
+//  HERO PARTICLES
+// ════════════════════════════════════════
+(function() {
+  const c = document.getElementById('particles');
+  for (let i = 0; i < 40; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${(Math.random()*6).toFixed(2)}s;animation-duration:${(4+Math.random()*4).toFixed(2)}s;width:${(1+Math.random()*2).toFixed(1)}px;height:${(1+Math.random()*2).toFixed(1)}px;opacity:${(0.15+Math.random()*0.45).toFixed(2)}`;
+    c.appendChild(p);
+  }
+})();
+
+// ════════════════════════════════════════
+//  PRODUCT DATA
+// ════════════════════════════════════════
+const PRODUCTS = [
+  {
+    id:0, brand:'ASUS ROG', brandCls:'rog', name:'Zephyrus G16', sub:'Eclipse Gray · Core Ultra 9 · RTX 4090 · 2025',
+    sku:'GA403UV-DS94', stars:'★★★★★', score:'4.9', reviews:'2,341 Ratings', sold:'🔥 1,200+ sold this month',
+    price:149995, was:169995, monthly:'₱4,166/mo', stock:'In Stock', urgency:'⚠️ Only 7 units left!',
+    imgs:[
+      {s:'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=800&q=85',c:'Front view'},
+      {s:'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=85',c:'Side profile'},
+      {s:'https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800&q=85',c:'Keyboard view'},
+      {s:'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&q=85',c:'Open angle'},
+    ],
+    configs:[{l:'32GB · 1TB',p:149995},{l:'32GB · 2TB',p:169995},{l:'64GB · 2TB',p:199995,b:'TOP SPEC'}],
+    colors:[{n:'Eclipse Gray',h:'#3b3b47'},{n:'Moonlight Black',h:'#14141e'},{n:'Platinum White',h:'#d4d4d8'}],
+    keyspecs:[['CPU','Intel® Core™ Ultra 9 185H · up to 5.1GHz · 24 Cores'],['GPU','NVIDIA® RTX™ 4090 16GB GDDR6X · 175W TGP'],['Display','16" OLED 2560×1600 · 240Hz · 0.2ms · 100% DCI-P3'],['RAM','32GB LPDDR5X-7500 (Onboard)'],['Storage','1TB PCIe® 4.0 NVMe™ + 1× M.2 Slot'],['Battery','90Wh · 240W USB-C PD · MIL-STD-810H'],['OS','Windows 11 Home 64-bit'],['Weight','1.85 kg']],
+    fullspecs:[['Platform',[['CPU','Intel Core Ultra 9 185H, up to 5.1GHz'],['GPU','RTX 4090 16GB GDDR6X (175W TGP, MUX Switch)'],['OS','Windows 11 Home 64-bit']]],['Display',[['Panel','16" OLED 2560×1600 WQXGA'],['Refresh Rate','240Hz / 0.2ms GTG'],['Color Gamut','100% DCI-P3 · Pantone® Validated'],['HDR','VESA DisplayHDR True Black 500']]],['Connectivity',[['Wi-Fi','Wi-Fi 7 (802.11be)'],['Bluetooth','5.4'],['USB-C','2× Thunderbolt 4'],['USB-A','2× USB 3.2 Gen 2'],['HDMI','2.1 FRL (4K@120Hz)']]]],
+    overview:'The ROG Zephyrus G16 (2025) is the pinnacle of gaming laptop engineering. At just 18mm thin, it packs desktop-class RTX 4090 performance with a breathtaking 240Hz OLED display. Engineered for competitive esports players and creators who refuse to compromise.',
+    features:['OLED NanoEdge 240Hz · Pantone® Validated · True Black HDR','RTX 4090 175W TGP · DLSS 3.5 Frame Generation · Ray Tracing','Tri-Fan Cooling · 84 blades · Liquid metal compound on CPU','Wi-Fi 7 + BT 5.4 · Ultra-low latency multiplayer','90Wh battery · Charge to 50% in 30 min via USB-C'],
+    reviews:[{n:'Miguel K.',cl:'#e6003a',d:'March 28, 2025',s:'★★★★★',t:'Best laptop ever — bar none.',b:'The OLED is absolutely stunning. Running Cyberpunk 2077 at 4K ultra gets 80+ FPS with DLSS. Temps stay cool even after 3 hours. Worth every peso.',h:142,cfg:'32GB / 1TB · Eclipse Gray'},{n:'Sofia L.',cl:'#00e5ff',d:'March 15, 2025',s:'★★★★★',t:'3D renders dropped from 2hrs to 18 min.',b:'RTX 4090 with CUDA completely transformed my workflow. 100% DCI-P3 means color accuracy without an external monitor.',h:98,cfg:'64GB / 2TB · Moonlight Black'}]
+  },
+  {
+    id:1, brand:'ASUS ROG', brandCls:'rog', name:'Strix SCAR 18 G834', sub:'Off Black · i9-14900HX · RTX 4090 · 18" QHD+ 240Hz',
+    sku:'G834JYR-XS97', stars:'★★★★★', score:'4.9', reviews:'1,204 Ratings', sold:'🔥 800+ sold this month',
+    price:199995, was:219995, monthly:'₱5,555/mo', stock:'In Stock', urgency:'⚠️ Only 4 units left!',
+    imgs:[{s:'https://images.unsplash.com/photo-1593642634402-b0eb5e2eebc9?w=800&q=85',c:'Front view'},{s:'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=85',c:'Side view'},{s:'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&q=85',c:'Open view'}],
+    configs:[{l:'32GB · 1TB',p:199995},{l:'64GB · 2TB',p:229995,b:'ULTIMATE'}],
+    colors:[{n:'Off Black',h:'#1a1a1a'},{n:'Volt Green',h:'#1a3d1a'}],
+    keyspecs:[['CPU','Intel® Core™ i9-14900HX · up to 5.8GHz · 24 Cores'],['GPU','NVIDIA® RTX™ 4090 16GB GDDR6X · 175W TGP'],['Display','18" QHD+ 2560×1600 · 240Hz · 3ms · 100% DCI-P3'],['RAM','32GB DDR5-4800 (2× SODIMM, upgradable)'],['Storage','1TB PCIe® 4.0 NVMe™ + 3× M.2 Slots'],['Battery','90Wh · 330W AC Adapter · MIL-STD-810H'],['OS','Windows 11 Home 64-bit'],['Weight','3.1 kg']],
+    fullspecs:[['Platform',[['CPU','Intel Core i9-14900HX, up to 5.8GHz, 24C/32T'],['GPU','RTX 4090 16GB (175W TGP, MUX Switch)'],['OS','Windows 11 Home 64-bit']]],['Display',[['Panel','18" IPS-level 2560×1600 QHD+'],['Refresh Rate','240Hz / 3ms GTG'],['Color Gamut','100% DCI-P3'],['Peak Brightness','1100 nits']]],['Connectivity',[['Wi-Fi','Wi-Fi 6E (802.11ax)'],['Bluetooth','5.3'],['USB-C','2× USB4 (40Gbps)'],['USB-A','4× USB 3.2 Gen 2'],['HDMI','2.1 (4K@120Hz)']]]],
+    overview:'The ROG Strix SCAR 18 is built for players who refuse any compromise. With the i9-14900HX and full-power RTX 4090 at 175W TGP, this is the most powerful gaming laptop in the ASUS lineup. Its 18" QHD+ 240Hz display dominates your field of view.',
+    features:['i9-14900HX · 24 cores up to 5.8GHz Turbo','RTX 4090 175W · Maximum possible laptop GPU performance','Upgradable 2× SODIMM DDR5 RAM slots','3× M.2 SSD slots for massive storage expansion','ROG Keystone II hardware security dongle included'],
+    reviews:[{n:'Carlo B.',cl:'#e6003a',d:'April 1, 2025',s:'★★★★★',t:'Absolute monster. Nothing compares.',b:'Runs everything at max settings. 240Hz display is silky smooth. Heavy but worth it for desk use.',h:88,cfg:'32GB / 1TB · Off Black'}]
+  },
+  {
+    id:2, brand:'ASUS ROG', brandCls:'rog', name:'Flow X16 2-in-1', sub:'Star Black · Ryzen 9 7940HX · RTX 4070 · 16" QHD+',
+    sku:'GV601VU-NL015W', stars:'★★★★½', score:'4.6', reviews:'876 Ratings', sold:'500+ sold this month',
+    price:109995, was:129995, monthly:'₱3,055/mo', stock:'In Stock', urgency:'⚠️ Only 10 units left!',
+    imgs:[{s:'https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800&q=85',c:'Front view'},{s:'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=800&q=85',c:'Tablet mode'}],
+    configs:[{l:'16GB · 512GB',p:109995},{l:'32GB · 1TB',p:124995}],
+    colors:[{n:'Star Black',h:'#1a1a2e'},{n:'Moonlight White',h:'#e8e8f0'}],
+    keyspecs:[['CPU','AMD Ryzen™ 9 7940HX · up to 5.2GHz · 8 Cores'],['GPU','NVIDIA® RTX™ 4070 8GB GDDR6 · 100W TGP'],['Display','16" QHD+ 2560×1600 · 165Hz · 3ms · 100% DCI-P3'],['RAM','16GB LPDDR5X-7500 (Onboard)'],['Storage','512GB PCIe® 4.0 NVMe™'],['Form Factor','360° hinge · Laptop / Tablet / Tent / Stand'],['OS','Windows 11 Home 64-bit'],['Weight','2.3 kg']],
+    fullspecs:[['Platform',[['CPU','AMD Ryzen 9 7940HX, up to 5.2GHz, 8C/16T'],['GPU','RTX 4070 8GB (100W TGP)'],['OS','Windows 11 Home 64-bit']]],['Display',[['Panel','16" IPS 2560×1600 QHD+'],['Refresh Rate','165Hz / 3ms GTG'],['Touch','10-point multitouch'],['Color','100% DCI-P3']]],['Connectivity',[['Wi-Fi','Wi-Fi 6E'],['Bluetooth','5.3'],['USB-C','2× Thunderbolt 4'],['USB-A','1× USB 3.2 Gen 1'],['HDMI','2.0b']]]],
+    overview:'The ROG Flow X16 is the ultimate convertible gaming laptop. A 360° hinge lets you game in laptop mode, sketch in tablet mode, or present in tent mode — all powered by Ryzen 9 7940HX and RTX 4070.',
+    features:['360° hinge · Laptop, Tablet, Tent, and Stand modes','RTX 4070 100W TGP · Solid 1080p/1440p gaming','16" QHD+ 165Hz · Vivid and fast IPS panel','Active stylus compatible for creative work','MIL-STD-810H certified durability'],
+    reviews:[{n:'Dana S.',cl:'#8b5cf6',d:'March 20, 2025',s:'★★★★★',t:'Best 2-in-1 I have ever used.',b:'Game on it at night, sketch on it by day. RTX 4070 handles everything. Display is gorgeous.',h:41,cfg:'16GB / 512GB · Star Black'}]
+  },
+  {
+    id:3, brand:'ASUS TUF', brandCls:'tuf', name:'TUF Gaming A16', sub:'Graphite Black · Ryzen 7 7745HX · RTX 4060 · 16" FHD',
+    sku:'FA617NS-A16RX4060', stars:'★★★★½', score:'4.7', reviews:'3,820 Ratings', sold:'🔥 2,500+ sold this month',
+    price:74995, was:84995, monthly:'₱2,083/mo', stock:'In Stock', urgency:'',
+    imgs:[{s:'https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=85',c:'Front view'},{s:'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&q=85',c:'Side view'}],
+    configs:[{l:'16GB · 512GB',p:74995},{l:'16GB · 1TB',p:81995},{l:'32GB · 1TB',p:89995}],
+    colors:[{n:'Graphite Black',h:'#2a2a2a'},{n:'Jaeger Gray',h:'#4a5568'}],
+    keyspecs:[['CPU','AMD Ryzen™ 7 7745HX · up to 5.1GHz · 8 Cores'],['GPU','NVIDIA® RTX™ 4060 8GB GDDR6 · 140W TGP'],['Display','16" FHD 1920×1080 · 165Hz · 3ms'],['RAM','16GB DDR5-4800 (2× SODIMM, upgradable)'],['Storage','512GB PCIe® 4.0 NVMe™'],['Battery','90Wh · 280W AC Adapter · MIL-STD-810H'],['OS','Windows 11 Home 64-bit'],['Weight','2.2 kg']],
+    fullspecs:[['Platform',[['CPU','AMD Ryzen 7 7745HX, up to 5.1GHz, 8C/16T'],['GPU','RTX 4060 8GB (140W TGP, MUX Switch)'],['OS','Windows 11 Home 64-bit']]],['Display',[['Panel','16" IPS 1920×1080 FHD'],['Refresh Rate','165Hz / 3ms GTG'],['Color','62.5% sRGB']]],['Connectivity',[['Wi-Fi','Wi-Fi 6 (802.11ax)'],['Bluetooth','5.3'],['USB-C','1× USB 3.2 Gen 2'],['USB-A','3× USB 3.2 Gen 1'],['HDMI','2.1 (4K@60Hz)']]]],
+    overview:'Built tough, priced right. The TUF Gaming A16 is MIL-STD-810H certified. Ryzen 7 7745HX paired with RTX 4060 140W TGP delivers exceptional 1080p gaming performance at a price that won\'t break the bank.',
+    features:['MIL-STD-810H · 12-point military durability certification','RTX 4060 140W TGP · High-performance 1080p gaming','Upgradable 2× SODIMM DDR5 slots','90Wh battery · One of the largest in class','Self-cleaning dual fan design'],
+    reviews:[{n:'James P.',cl:'#22c55e',d:'April 2, 2025',s:'★★★★★',t:'Best budget gaming laptop money can buy.',b:'Gets 120+ FPS in Valorant, 80+ in Warzone. Built like a tank. Battery lasts 5+ hours on casual use.',h:203,cfg:'16GB / 512GB · Graphite Black'}]
+  },
+  {
+    id:4, brand:'ASUS TUF', brandCls:'tuf', name:'TUF Gaming F15', sub:'Mecha Gray · i7-13700H · RTX 4060 · 15.6" FHD',
+    sku:'FX507VU-F15I7R60', stars:'★★★★☆', score:'4.4', reviews:'2,156 Ratings', sold:'1,800+ sold this month',
+    price:64995, was:72995, monthly:'₱1,805/mo', stock:'In Stock', urgency:'',
+    imgs:[{s:'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&q=85',c:'Front view'},{s:'https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&q=85',c:'Side view'}],
+    configs:[{l:'16GB · 512GB',p:64995},{l:'16GB · 1TB',p:71995}],
+    colors:[{n:'Mecha Gray',h:'#3d3d3d'},{n:'Graphite Black',h:'#1a1a1a'}],
+    keyspecs:[['CPU','Intel® Core™ i7-13700H · up to 5.0GHz · 14 Cores'],['GPU','NVIDIA® RTX™ 4060 8GB GDDR6 · 140W TGP'],['Display','15.6" FHD 1920×1080 · 144Hz · 3ms'],['RAM','16GB DDR4-3200 (2× SODIMM, upgradable)'],['Storage','512GB PCIe® 4.0 NVMe™'],['Battery','90Wh · 240W AC Adapter · MIL-STD-810H'],['OS','Windows 11 Home 64-bit'],['Weight','2.2 kg']],
+    fullspecs:[['Platform',[['CPU','Intel Core i7-13700H, up to 5.0GHz, 14C/20T'],['GPU','RTX 4060 8GB (140W TGP)'],['OS','Windows 11 Home 64-bit']]],['Display',[['Panel','15.6" IPS 1920×1080 FHD'],['Refresh Rate','144Hz / 3ms GTG'],['Color','72% NTSC']]],['Connectivity',[['Wi-Fi','Wi-Fi 6 (802.11ax)'],['Bluetooth','5.3'],['USB-C','1× USB 3.2 Gen 2'],['USB-A','3× USB 3.2 Gen 1'],['HDMI','2.1']]]],
+    overview:'The TUF Gaming F15 packs i7-13700H and RTX 4060 into a proven MIL-STD-810H chassis. Whether you\'re grinding ranked matches or streaming your gameplay, the F15 handles it reliably with legendary TUF durability.',
+    features:['i7-13700H · 14 cores for multitasking excellence','RTX 4060 140W · Smooth 1080p gaming','MIL-STD-810H military-grade durability','90Wh large battery for extended sessions','Upgradable DDR4 RAM & M.2 storage'],
+    reviews:[{n:'Mark A.',cl:'#e6003a',d:'March 25, 2025',s:'★★★★★',t:'Solid workhorse. Zero complaints.',b:'Using it for college + gaming. Handles Premiere Pro and Fortnite equally well. Build feels premium.',h:112,cfg:'16GB / 512GB · Mecha Gray'}]
+  },
+  {
+    id:5, brand:'ASUS ZenBook', brandCls:'zen', name:'ZenBook Pro 14 OLED', sub:'Tech Black · Core Ultra 7 · RTX 4060 · 14.5" OLED',
+    sku:'UX6404VV-DS74T', stars:'★★★★★', score:'4.8', reviews:'892 Ratings', sold:'600+ sold this month',
+    price:109995, was:119995, monthly:'₱3,055/mo', stock:'In Stock', urgency:'⚠️ Only 12 units left!',
+    imgs:[{s:'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=85',c:'Front view'},{s:'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=85',c:'Side view'}],
+    configs:[{l:'16GB · 512GB',p:109995},{l:'32GB · 1TB',p:124995,b:'CREATOR+'}],
+    colors:[{n:'Tech Black',h:'#1a1a1a'},{n:'Ponder Blue',h:'#2d4a6e'}],
+    keyspecs:[['CPU','Intel® Core™ Ultra 7 155H · up to 4.8GHz · 16 Cores'],['GPU','NVIDIA® RTX™ 4060 8GB GDDR6 · 65W TGP'],['Display','14.5" OLED 2880×1800 · 120Hz · 0.2ms · 100% DCI-P3'],['RAM','16GB LPDDR5X (Onboard)'],['Storage','512GB PCIe® 4.0 NVMe™'],['Battery','76Wh · 96W USB-C PD charging'],['OS','Windows 11 Home 64-bit'],['Weight','1.6 kg']],
+    fullspecs:[['Platform',[['CPU','Intel Core Ultra 7 155H, up to 4.8GHz, 16C'],['GPU','RTX 4060 8GB (65W TGP)'],['OS','Windows 11 Home 64-bit']]],['Display',[['Panel','14.5" OLED 2880×1800 WQXGA+'],['Refresh Rate','120Hz / 0.2ms GTG'],['Color','100% DCI-P3 · Pantone® Validated'],['HDR','DisplayHDR True Black 600']]],['Connectivity',[['Wi-Fi','Wi-Fi 6E'],['Bluetooth','5.3'],['USB-C','2× Thunderbolt 4'],['USB-A','2× USB 3.2 Gen 2'],['HDMI','2.1 TMDS']]]],
+    overview:'The ZenBook Pro 14 OLED is crafted for creative professionals who demand beauty and performance. Its 14.5" OLED display at 2880×1800 delivers spectacular visuals, while Core Ultra 7 and RTX 4060 power through Lightroom, Premiere, and Blender.',
+    features:['14.5" OLED 2880×1800 · 100% DCI-P3 · Pantone® Validated','RTX 4060 + DLSS 3 · Accelerated creative AI workflows','Core Ultra 7 155H · 16 cores for efficient multitasking','Built-in numpad inside trackpad — double functionality','Gorilla Glass lid · Scratch-resistant and refined'],
+    reviews:[{n:'Nina C.',cl:'#8b5cf6',d:'April 3, 2025',s:'★★★★★',t:'Perfect laptop for designers.',b:'OLED display is jaw-dropping. Color accuracy is unmatched. Thin and light enough for client meetings.',h:78,cfg:'32GB / 1TB · Tech Black'}]
+  },
+  {
+    id:6, brand:'ASUS ProArt', brandCls:'pro', name:'ProArt Studiobook 16', sub:'Nano Black · Core Ultra 9 · RTX 4090 · 16" OLED 4K',
+    sku:'H7604JI-DS96T', stars:'★★★★★', score:'5.0', reviews:'412 Ratings', sold:'200+ sold this month',
+    price:229995, was:249995, monthly:'₱6,388/mo', stock:'In Stock', urgency:'⚠️ Only 3 units left!',
+    imgs:[{s:'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=85',c:'Front view'},{s:'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=85',c:'Display view'}],
+    configs:[{l:'32GB · 1TB',p:229995},{l:'64GB · 2TB',p:259995,b:'MAX CONFIG'}],
+    colors:[{n:'Nano Black',h:'#0d0d0d'}],
+    keyspecs:[['CPU','Intel® Core™ Ultra 9 185H · up to 5.1GHz · 24 Cores'],['GPU','NVIDIA® RTX™ 4090 16GB GDDR6X · 175W TGP'],['Display','16" OLED 3840×2400 (4K) · 60Hz · 0.2ms · 100% DCI-P3'],['RAM','32GB DDR5-4800 (2× SODIMM, upgradable)'],['Storage','1TB PCIe® 4.0 NVMe™ + 2× M.2 Slots'],['Special','ASUS Dial for precision app control'],['OS','Windows 11 Pro 64-bit'],['Weight','2.4 kg']],
+    fullspecs:[['Platform',[['CPU','Intel Core Ultra 9 185H, up to 5.1GHz, 24C'],['GPU','RTX 4090 16GB GDDR6X (175W TGP)'],['OS','Windows 11 Pro 64-bit']]],['Display',[['Panel','16" OLED 3840×2400 4K+'],['Refresh Rate','60Hz / 0.2ms GTG'],['Color','100% DCI-P3 · Pantone® Validated'],['Certification','Calman Verified · DisplayHDR True Black 600']]],['Connectivity',[['Wi-Fi','Wi-Fi 6E'],['Bluetooth','5.3'],['USB-C','2× Thunderbolt 4 + 1× USB4'],['USB-A','2× USB 3.2 Gen 2'],['SD Reader','SD UHS-II']]]],
+    overview:'The ProArt Studiobook 16 is ASUS\'s flagship creative workstation. With a 4K OLED display, RTX 4090, and the exclusive ASUS Dial — a physical precision controller for creative apps — it is purpose-built for VFX, 3D artists, and video editors who need the absolute best.',
+    features:['4K OLED 3840×2400 · Calman Verified color accuracy','ASUS Dial · Haptic precision control for Adobe & Blender','RTX 4090 175W · Fastest laptop GPU for rendering','Windows 11 Pro · Enterprise-grade security included','Upgradable 2× SODIMM + 2× M.2 storage slots'],
+    reviews:[{n:'Raphael T.',cl:'#f59e0b',d:'March 30, 2025',s:'★★★★★',t:'The ultimate creative machine.',b:'The ASUS Dial changed how I work in Premiere. 4K OLED is the most accurate display I\'ve used. RTX 4090 renders incredibly fast.',h:55,cfg:'64GB / 2TB · Nano Black'}]
+  },
+  {
+    id:7, brand:'ASUS ROG', brandCls:'rog', name:'ROG Ally X', sub:'Black · Ryzen Z1 Extreme · AMD RDNA 3 · 7" FHD 120Hz',
+    sku:'RC72LA-NH018W', stars:'★★★★½', score:'4.6', reviews:'2,105 Ratings', sold:'🔥 1,500+ sold this month',
+    price:49995, was:55995, monthly:'₱1,388/mo', stock:'In Stock', urgency:'',
+    imgs:[{s:'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=85',c:'Front view'}],
+    configs:[{l:'24GB · 1TB',p:49995}],
+    colors:[{n:'Black',h:'#111111'}],
+    keyspecs:[['CPU/GPU','AMD Ryzen™ Z1 Extreme · RDNA 3 iGPU · 12 CUs'],['Display','7" FHD 1920×1080 · 120Hz · 500 nits'],['RAM','24GB LPDDR5X (Onboard)'],['Storage','1TB PCIe® 4.0 NVMe™'],['Battery','80Wh · Longest in class'],['Connectivity','Wi-Fi 6E · BT 5.2 · USB-C (DP, PD 65W)'],['OS','Windows 11 Home'],['Weight','678 g']],
+    fullspecs:[['Platform',[['SOC','AMD Ryzen Z1 Extreme, 8C/16T'],['iGPU','RDNA 3 · 12 Compute Units'],['OS','Windows 11 Home']]],['Display',[['Panel','7" IPS 1920×1080 FHD'],['Refresh Rate','120Hz'],['Brightness','500 nits']]],['Connectivity',[['Wi-Fi','Wi-Fi 6E'],['Bluetooth','5.2'],['USB-C','USB4 Gen 3×2 (DP 2.0, PD 65W)'],['XG Mobile Port','PCIe 3.0 ×8 eGPU']]]],
+    overview:'The ROG Ally X is the most powerful Windows handheld gaming PC ever made. With Ryzen Z1 Extreme, 24GB RAM, and an 80Wh battery — twice the original Ally — it plays your entire Steam library at home or on the go.',
+    features:['Ryzen Z1 Extreme · Most powerful handheld chip available','80Wh battery · 2× the original ROG Ally','24GB LPDDR5X · No compromises on performance','XG Mobile port · Add external GPU anytime you need','120Hz 500-nit display · Clear even outdoors'],
+    reviews:[{n:'Chris N.',cl:'#e6003a',d:'March 18, 2025',s:'★★★★★',t:'Best handheld PC. Period.',b:'Plays Elden Ring at 60fps high settings. Battery lasts 2.5 hours on demanding games, 5+ on light. Feels great in hands.',h:190,cfg:'24GB / 1TB · Black'}]
+  },
+];
+
+// ════════════════════════════════════════
+//  STATE
+// ════════════════════════════════════════
+let currentProd   = null;
+let currentConfig = null;
+let currentColor  = null;
+
+// ════════════════════════════════════════
+//  FILTER
+// ════════════════════════════════════════
+function filterProducts(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.prod-card').forEach((card, i) => {
+    const show = cat === 'all' || card.dataset.category === cat;
+    card.style.display = show ? '' : 'none';
+    if (show) {
+      card.classList.remove('in-view');
+      setTimeout(() => card.classList.add('in-view'), i * 60);
+    }
+  });
+}
+
+// ════════════════════════════════════════
+//  OPEN PRODUCT
+// ════════════════════════════════════════
+function openProduct(idx) {
+  const p = PRODUCTS[idx];
+  currentProd   = p;
+  currentConfig = p.configs[0];
+  currentColor  = p.colors[0];
+
+  document.getElementById('miBrand').textContent   = p.brand;
+  document.getElementById('miBrand').className     = 'mi-brand ' + p.brandCls;
+  document.getElementById('miSku').textContent     = 'SKU: ' + p.sku;
+  document.getElementById('miTitle').textContent   = p.name;
+  document.getElementById('miSub').textContent     = p.sub;
+  document.getElementById('miStars').textContent   = p.stars;
+  document.getElementById('miScore').textContent   = p.score;
+  document.getElementById('miRevTxt').textContent  = p.reviews;
+  document.getElementById('miSoldTxt').textContent = p.sold;
+  document.getElementById('miPrice').textContent   = '₱' + p.price.toLocaleString();
+  document.getElementById('miWas').textContent     = '₱' + p.was.toLocaleString();
+  document.getElementById('miSave').textContent    = 'Save ₱' + (p.was - p.price).toLocaleString();
+  document.getElementById('miMonthly').textContent = p.monthly;
+  document.getElementById('miStockTxt').textContent= p.stock;
+  document.getElementById('miUrgency').textContent = p.urgency;
+
+  // Main image
+  document.getElementById('modalMainImg').src = p.imgs[0].s;
+  document.getElementById('modalCaption').textContent = p.imgs[0].c;
+
+  // Thumbnails
+  document.getElementById('modalThumbs').innerHTML = p.imgs.map((im, i) =>
+    `<button class="mthumb${i===0?' active':''}" onclick="mSwitchImg(this,'${im.s}','${im.c}')">
+      <img src="${im.s.replace('w=800','w=120')}" alt=""/>
+    </button>`).join('');
+
+  // Badges
+  document.getElementById('modalBadges').innerHTML =
+    idx===0 ? '<span class="mbadge red">NEW 2025</span><span class="mbadge gold">12% OFF</span>' :
+    idx===6 ? '<span class="mbadge gold">WORKSTATION</span>' :
+    idx===7 ? '<span class="mbadge cyan">HANDHELD</span>' : '';
+
+  // Configs
+  document.getElementById('mvConfigSel').textContent = currentConfig.l;
+  document.getElementById('mvConfigGrid').innerHTML = p.configs.map((c, i) =>
+    `<button class="mv-config${i===0?' active':''}" onclick="selectMConfig(this,'${c.l}',${c.p})">
+      <span class="mcc-top">${c.l.split('·')[0]||c.l}</span>
+      <span class="mcc-bot">${(c.l.split('·')[1]||'').trim()}</span>
+      <span class="mcc-price">₱${c.p.toLocaleString()}</span>
+      ${c.b ? `<span class="mcc-badge">${c.b}</span>` : ''}
+    </button>`).join('');
+
+  // Colors
+  document.getElementById('mvColorSel').textContent = currentColor.n;
+  document.getElementById('mvSwatches').innerHTML = p.colors.map((c, i) =>
+    `<button class="mv-swatch${i===0?' active':''}" style="--sw:${c.h}" data-name="${c.n}"
+      onclick="selectMColor(this)" title="${c.n}"><span class="sw-ck">✓</span></button>`).join('');
+
+  // Key specs
+  document.getElementById('miSpecsTbl').innerHTML = p.keyspecs.map(([k,v]) =>
+    `<div class="mis-row"><span>${k}</span><span>${v}</span></div>`).join('');
+
+  // Overview
+  document.getElementById('mtoContent').innerHTML = `
+    <p class="mto-p">${p.overview}</p>
+    <ul class="mto-list">${p.features.map(f => `<li>${f}</li>`).join('')}</ul>`;
+
+  // Full specs
+  document.getElementById('mtsContent').innerHTML = p.fullspecs.map(([cat, rows]) =>
+    `<div class="mts-grp"><h5>${cat}</h5><table><tbody>${rows.map(([k,v]) =>
+      `<tr><td>${k}</td><td>${v}</td></tr>`).join('')}</tbody></table></div>`).join('');
+
+  // Reviews
+  document.getElementById('mtrContent').innerHTML = `
+    <div class="mtr-sum">
+      <div class="mtr-big">
+        <span class="mtr-num">${p.score}</span>
+        <span class="mtr-s">${p.stars}</span>
+        <span class="mtr-lbl">${p.reviews}</span>
+      </div>
+    </div>
+    <div class="mtr-list">
+      ${p.reviews.map(r => `
+        <div class="mtr-card">
+          <div class="mtr-hd">
+            <div class="mtr-av" style="background:${r.cl}">${r.n.split(' ').map(x=>x[0]).join('')}</div>
+            <div class="mtr-meta"><span class="mtr-name">${r.n}</span><span class="mtr-date">${r.d}</span><span class="mtr-ver">✅ Verified Purchase</span></div>
+            <span class="mtr-star">${r.s}</span>
+          </div>
+          <h6>${r.t}</h6>
+          <p>${r.b}</p>
+          <div class="mtr-ft"><button>👍 Helpful (${r.h})</button><span>${r.cfg}</span></div>
+        </div>`).join('')}
+    </div>`;
+
+  // Reset tabs & wishlist
+  document.querySelectorAll('.mt-pane').forEach(p => p.classList.add('hidden'));
+  document.getElementById('mtOverview').classList.remove('hidden');
+  document.querySelectorAll('.mt-tab').forEach(b => b.classList.remove('active'));
+  document.querySelector('.mt-tab').classList.add('active');
+  document.getElementById('modalQty').value = 1;
+  const wb = document.getElementById('miWishBtn');
+  wb.textContent = '♡ WISHLIST';
+  wb.classList.remove('wished');
+
+  document.getElementById('modalOverlay').classList.add('show');
+  document.getElementById('productModal').classList.add('open');
+  document.body.classList.add('modal-open');
+}
+
+function closeProduct() {
+  document.getElementById('modalOverlay').classList.remove('show');
+  document.getElementById('productModal').classList.remove('open');
+  document.body.classList.remove('modal-open');
+}
+
+document.getElementById('modalOverlay').addEventListener('click', closeProduct);
+document.getElementById('modalCloseBtn').addEventListener('click', closeProduct);
+
+function mSwitchImg(el, src, cap) {
+  document.getElementById('modalMainImg').src = src;
+  document.getElementById('modalCaption').textContent = cap;
+  document.querySelectorAll('.mthumb').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function selectMConfig(el, label, price) {
+  document.querySelectorAll('.mv-config').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  currentConfig = { l: label, p: price };
+  document.getElementById('mvConfigSel').textContent = label;
+  document.getElementById('miPrice').textContent = '₱' + price.toLocaleString();
+}
+
+function selectMColor(el) {
+  document.querySelectorAll('.mv-swatch').forEach(s => s.classList.remove('active'));
+  el.classList.add('active');
+  currentColor = { n: el.dataset.name };
+  document.getElementById('mvColorSel').textContent = el.dataset.name;
+}
+
+function changeModalQty(d) {
+  const inp = document.getElementById('modalQty');
+  inp.value = Math.min(7, Math.max(1, parseInt(inp.value) + d));
+}
+function clampModalQty() {
+  const inp = document.getElementById('modalQty');
+  inp.value = Math.min(7, Math.max(1, parseInt(inp.value) || 1));
+}
+
+function switchMTab(id, btn) {
+  document.querySelectorAll('.mt-pane').forEach(p => p.classList.add('hidden'));
+  document.querySelectorAll('.mt-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.remove('hidden');
+  btn.classList.add('active');
+}
+
+function toggleWish(btn) {
+  btn.classList.toggle('wished');
+  btn.textContent = btn.classList.contains('wished') ? '♥ WISHLISTED' : '♡ WISHLIST';
+  showToast(btn.classList.contains('wished') ? '❤️ Saved to wishlist' : '💔 Removed from wishlist');
+}
+
+// ════════════════════════════════════════
+//  CART
+// ════════════════════════════════════════
+let cart = [];
+
+document.getElementById('miAddCartBtn').addEventListener('click', function() {
+  if (!currentProd) return;
+  const qty = parseInt(document.getElementById('modalQty').value);
+  const key = currentProd.id + '|' + currentConfig.l + '|' + currentColor.n;
+  const ex  = cart.find(i => i.key === key);
+  if (ex) ex.qty = Math.min(7, ex.qty + qty);
+  else cart.push({ key, qty, name: currentProd.name, config: currentConfig.l, color: currentColor.n, price: currentConfig.p, img: currentProd.imgs[0].s });
+  updateCartUI();
+  showToast('✅ ' + qty + '× ' + currentProd.name + ' added to cart');
+  openCart();
+});
+
+function updateCartUI() {
+  const total = cart.reduce((s, i) => s + i.qty, 0);
+  document.getElementById('cartCount').textContent     = total;
+  document.getElementById('cartCountSide').textContent = total;
+  renderCart();
+}
+
+function renderCart() {
+  const el = document.getElementById('cartItems');
+  const ft = document.getElementById('cartFoot');
+  if (!cart.length) {
+    el.innerHTML = '<div class="cs-empty"><span>🛒</span><p>Your cart is empty</p></div>';
+    ft.style.display = 'none'; return;
+  }
+  let total = 0;
+  el.innerHTML = cart.map((item, i) => {
+    total += item.price * item.qty;
+    return `<div class="cs-item">
+      <img src="${item.img.replace('w=800','w=80')}" alt=""/>
+      <div class="ci-wrap">
+        <p class="ci-n">${item.name}</p>
+        <p class="ci-m">${item.config} · ${item.color}</p>
+        <div class="ci-r">
+          <span class="ci-p">₱${(item.price*item.qty).toLocaleString()}</span>
+          <div class="ci-q">
+            <button onclick="cartQty(${i},-1)">−</button>
+            <span>${item.qty}</span>
+            <button onclick="cartQty(${i},1)">+</button>
+          </div>
+          <button class="ci-del" onclick="cartRemove(${i})">✕</button>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+  document.getElementById('cartTotal').textContent = '₱' + total.toLocaleString();
+  ft.style.display = 'block';
+}
+
+function cartQty(i, d)  { cart[i].qty = Math.min(7, Math.max(1, cart[i].qty + d)); updateCartUI(); }
+function cartRemove(i)  { cart.splice(i, 1); updateCartUI(); showToast('🗑 Item removed'); }
+
+function openCart() {
+  document.getElementById('cartSidebar').classList.add('open');
+  document.getElementById('cartOverlay').classList.add('show');
+}
+function closeCart() {
+  document.getElementById('cartSidebar').classList.remove('open');
+  document.getElementById('cartOverlay').classList.remove('show');
+}
+function toggleCart() {
+  document.getElementById('cartSidebar').classList.toggle('open');
+  document.getElementById('cartOverlay').classList.toggle('show');
+}
+
+document.getElementById('cartToggleBtn').addEventListener('click', toggleCart);
+document.getElementById('cartCloseBtn').addEventListener('click', closeCart);
+document.getElementById('cartContBtn').addEventListener('click', closeCart);
+document.getElementById('cartOverlay').addEventListener('click', closeCart);
+
+// ════════════════════════════════════════
+//  TOAST
+// ════════════════════════════════════════
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._t);
+  t._t = setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ════════════════════════════════════════
+//  SCROLL ANIMATIONS
+// ════════════════════════════════════════
+const scrollObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const delay = parseInt(e.target.dataset.delay) || 0;
+      setTimeout(() => e.target.classList.add('in-view'), delay);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.prod-card').forEach((el, i) => {
+  el.dataset.delay = i * 70;
+  scrollObs.observe(el);
+});
+</script>
+</body>
+</html>
